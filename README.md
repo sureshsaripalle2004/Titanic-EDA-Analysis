@@ -3,15 +3,11 @@
 ## Objective
 To perform Exploratory Data Analysis (EDA) on the Titanic dataset to understand data distribution, detect missing values, and identify patterns.
 
----
-
 ## Tools Used
 - Python
 - Pandas
 - Matplotlib
 - Seaborn
-
----
 
 ## Steps Performed
 1. Loaded the dataset
@@ -25,16 +21,12 @@ To perform Exploratory Data Analysis (EDA) on the Titanic dataset to understand 
    - Pairplot
 6. Analyzed relationships between features
 
----
-
 ## Missing Values Analysis
 - Age column has missing values → can be filled using median
 - Cabin column has many missing values → can be dropped
 - Embarked has few missing values → can be filled using mode
 
 (Note: Only analysis is done, no heavy preprocessing as per task instructions.)
-
----
 
 ## Key Insights
 - Survival rate is around 38%
@@ -44,13 +36,9 @@ To perform Exploratory Data Analysis (EDA) on the Titanic dataset to understand 
 - Most passengers belong to 3rd class
 - Age distribution is approximately normal
 
----
-
 ## Files in Repository
 - Task2_EDA_Titanic.ipynb → Google colab with full analysis
 - Titanic-Dataset.csv → Dataset used
-
----
 
 ## Conclusion
 EDA helped in understanding the dataset, identifying missing values, detecting outliers, and discovering important patterns useful for machine learning.
